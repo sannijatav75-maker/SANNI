@@ -1,0 +1,6 @@
+{
+  "name": "बांके बिहारी शुद्ध शाकाहारी होटल (Bankey Bihari Shuddh Shakahari Hotel)",
+  "description": "Premium highway family restaurant in Sahajpur, Rajasthan, offering authentic pure vegetarian food, comfortable family atmosphere, and 24-hour service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
